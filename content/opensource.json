@@ -8,7 +8,7 @@
       "description": "Mehrsprachiges, datenbankgestütztes FAQ-System für PHP 8 mit MySQL, PostgreSQL, SQLite und weiteren Datenbanken. Mein Hauptprojekt seit 2001: Architektur, Entwicklung, Releases und Community. In über 40 Sprachen übersetzt, lizenziert unter der Mozilla Public License 2.0, im Einsatz bei Unternehmen, Behörden und Hochschulen.",
       "url": "https://www.phpmyfaq.de",
       "since": 2001,
-      "stars": 621,
+      "stars": 624,
       "featured": true,
       "links": [
         {
@@ -24,7 +24,7 @@
           "url": "https://www.phpmyfaq.de/docs"
         }
       ],
-      "releases": 153
+      "releases": 155
     }
   ],
   "contributions": [
@@ -84,5 +84,5 @@
       "what": "Dokumentation."
     }
   ],
-  "fetchedAt": "2026-10-18"
+  "fetchedAt": "2026-12-01"
 }
