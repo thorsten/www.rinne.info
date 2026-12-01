@@ -25,21 +25,21 @@
   "devDependencies": {
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/jetbrains-mono": "^5.3.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/mime-types": "^3",
-    "@types/node": "^24",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/mime-types": "^3.0.1",
+    "@types/node": "^26.6.11",
     "fast-glob": "^3.3.3",
     "mime-types": "^3.0.2",
-    "oxfmt": "^0.73.0",
-    "oxlint": "^1.88.0",
-    "sharp": "^0.35.5",
-    "tailwindcss": "^4.3.3",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
     "trash": "^10.1.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.4"
+    "vite": "^8.4.0"
   },
   "engines": {
-    "node": ">=24",
+    "node": ">=26",
     "pnpm": ">=10"
   },
   "packageManager": "pnpm@12.11.2"

@@ -4,7 +4,7 @@ Personal homepage of Thorsten Rinne. Static site built with [Vite](https://vite.
 
 ## Requirements
 
-- Node.js 24 or newer (see `.node-version`)
+- Node.js 26 or newer (see `.node-version`)
 - [pnpm](https://pnpm.io) 10 or newer
 
 ## Quick start
