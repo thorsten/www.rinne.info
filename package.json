@@ -30,7 +30,7 @@
     "@types/node": "^26.6.11",
     "fast-glob": "^3.3.3",
     "mime-types": "^3.0.2",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.96.0",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
